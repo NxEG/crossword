@@ -1,7 +1,7 @@
 # BUILD — بصمة البناء (كل ملف لوحده)
 zip: crossword.zip
-zip_sha256: 9d1968010dfeb82310cee740588416712d181b322b139d96980cf902e94fb1e8
-zip_bytes: 70464
+zip_sha256: bd0feac8f896982637544a2b7a9c3f32d55f25d2adffbed3e1af0fed1ec9aff7
+zip_bytes: 70878
 fetch_calls_app_code: 0
 fetch_calls_service_worker: 1  (same-origin cache only)
 external_urls_in_code: 2
@@ -10,7 +10,7 @@ zip_deterministic: yes  (sorted entries, fixed 1980-01-01 timestamps, deflate 9)
 ## هاش كل ملف جوّه الزيب
 LICENSE                cd5a414549ee8ee945655239f7893af24fa24e8dce43dd10b1bbf9f7dbfb9a99
 NOTICE                 bd87094d03c644f3546dd91569248f5994ea0d54d91c6ac60487ef2ffea15463
-README.md              0fbc214b34c1374ed8af519a0e11df4b9794d52e15ff5dfc162a95bf91ae1ab7
+README.md              5abbbae87c62e793d2e68176b0172e002f02a53de135465717b06b8283cf648e
 app.js                 8caed31a741425ea23d036b2248439105378085b139120e25d424f5256025877
 check_clues.py         cc020a3ec6bb0e719cc1c64876bbc375e095ec382b33180646bee24c4320855b
 fonts/OFL.txt          ca2a87ccd77d27626af4e895fd59c8410c9361088d95db4b53ffa0911897d10d
