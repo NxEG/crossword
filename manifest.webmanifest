@@ -1,0 +1,13 @@
+{
+  "name": "كلمات متقاطعة",
+  "short_name": "كلمات",
+  "description": "لغز كلمات متقاطعة عربى جديد كل مرة، بدون إنترنت",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4F7FA",
+  "theme_color": "#12293D",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
