@@ -1,0 +1,23 @@
+كلمات متقاطعة — Arabic Crossword
+Copyright (c) 2026 NxEG
+
+الاستنادات:
+
+1) Crossword Layout Generator — محرك ترتيب الكلمات على الشبكة
+   المصدر: https://github.com/MichaelWehar/Crossword-Layout-Generator
+   الترخيص: MIT License, Copyright (c) 2018 Michael Wehar
+   الملف: vendor/layout_generator.js (نسخة كما هى، بدون تعديل)
+   آخر تحديث للمصدر: 2025-04-21 (أقدم من ١٢ شهر — قبلناه لأن الملف خوارزمية
+   ترتيب نقية: ٤٨٤ سطر، بدون أى dependencies، بدون DOM، بدون شبكة، وبدون
+   أى مدخلات مستخدم — فسطحه الأمنى صفر ومفيش حاجة فيه محتاجة تصليح أمنى.
+   التطبيق أصلى فى معظمه: الواجهة، الشبكة، التلميحات، الحارس، والبنك كله من عندنا.)
+
+2) بنك الكلمات والتلميحات
+   مكتوب أصلاً لـNxEG (٥٢ كلمة، موضوع «مصر»)، مش مأخوذ من قاموس ولا قاعدة
+   بيانات ولا موقع ألغاز. الفحص الآلى فى check_clues.py.
+
+3) خط Cairo
+   المصدر: https://github.com/google/fonts/tree/main/ofl/cairo
+   الترخيص: SIL Open Font License 1.1 — النص الكامل فى fonts/OFL.txt
+
+كل الملفات مضمومة محليًا: التطبيق بيشتغل بدون أى طلب خارجى.
