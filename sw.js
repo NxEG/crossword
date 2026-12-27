@@ -1,5 +1,5 @@
 /* كلمات متقاطعة — service worker: أوفلاين بعد أول فتح */
-var CACHE = 'crossword-v1';
+var CACHE = 'crossword-v2';
 var FILES = ['./', 'index.html', 'styles.css', 'app.js', 'words.js',
   'vendor/layout_generator.js', 'fonts/cairo-400.woff2', 'fonts/cairo-600.woff2',
   'fonts/cairo-700.woff2', 'icon.svg', 'manifest.webmanifest', 'privacy.html', 'licenses.html'];

@@ -174,6 +174,54 @@
     $('progress').textContent = '٠ / ' + toAr(countCells());
     var first = S.words.slice().sort(function (a, b) { return a.num - b.num; })[0];
     if (first) focusCell(first.cells[0]);
+    saveState();
+  }
+
+  /* ── حفظ اللغز المفتوح (localStorage) ── */
+  var SAVE_KEY = 'crossword-save-v1';
+  function saveState() {
+    try {
+      var cells = [];
+      S.cells.forEach(function (cl) { cells.push([cl.r, cl.c, cl.letter, cl.num, (cl.words || []).slice()]); });
+      var words = S.words.map(function (w) {
+        return { a: w.answer, d: w.display, c: w.clue, t: w.topic, dir: w.dir, n: w.num,
+                 cs: w.cells.map(function (cl) { return [cl.r, cl.c]; }) };
+      });
+      var entries = {};
+      S.cells.forEach(function (cl) { if (cl.input && cl.input.value) entries[cl.r + ',' + cl.c] = cl.input.value; });
+      localStorage.setItem(SAVE_KEY, JSON.stringify({ v: 1, rows: S.rows, cols: S.cols, cells: cells, words: words, entries: entries }));
+    } catch (e) { /* التخزين مقفول — التطبيق بيكمل عادى */ }
+  }
+
+  function restore() {
+    var raw = null;
+    try { raw = localStorage.getItem(SAVE_KEY); } catch (e) { return false; }
+    if (!raw) return false;
+    var d;
+    try { d = JSON.parse(raw); } catch (e) { return false; }
+    if (!d || d.v !== 1 || !d.rows || !d.cols || !d.words || !d.cells || !d.words.length) return false;
+    S.rows = d.rows; S.cols = d.cols; S.cells = new Map(); S.words = [];
+    d.cells.forEach(function (a) {
+      S.cells.set(a[0] + ',' + a[1], { r: a[0], c: a[1], letter: a[2], num: a[3], words: a[4] || [] });
+    });
+    d.words.forEach(function (w) {
+      S.words.push({ answer: w.a, display: w.d, clue: w.c, topic: w.t, dir: w.dir, num: w.n,
+        cells: (w.cs || []).map(function (rc) { return S.cells.get(rc[0] + ',' + rc[1]); }) });
+    });
+    render();
+    $('meta').textContent = 'لغز ' + toAr(S.words.length) + ' كلمة · ' + toAr(S.rows) + '×' + toAr(S.cols);
+    var entries = d.entries || {}, filled = 0;
+    Object.keys(entries).forEach(function (k) {
+      var cl = S.cells.get(k);
+      if (cl && cl.input) { cl.input.value = entries[k]; filled++; }
+    });
+    updateProgress();
+    $('status').textContent = filled
+      ? 'كمّلنا اللغز اللى كنت فيه — ' + toAr(filled) + ' حرف محفوظ. «لغز جديد» بيبدأ لغز تانى.'
+      : 'كمّلنا اللغز اللى كنت فيه.';
+    var first = S.words.slice().sort(function (a, b) { return a.num - b.num; })[0];
+    if (first) focusCell(first.cells[0]);
+    return true;
   }
 
   function countCells() { return S.cells.size; }
@@ -281,6 +329,7 @@
       if (nx && nx.input) nx.input.focus();
     }
     updateProgress();
+    saveState();
   }
 
   function onKey(e) {
@@ -306,7 +355,7 @@
     }
     if (e.key === 'Backspace' && !e.target.value) {
       var prev = nextInWord(cellAt(r, c), true);
-      if (prev && prev.input) { prev.input.focus(); prev.input.value = ''; updateProgress(); }
+      if (prev && prev.input) { prev.input.focus(); prev.input.value = ''; updateProgress(); saveState(); }
     }
   }
 
@@ -372,5 +421,5 @@
     });
   }
 
-  newPuzzle();
+  if (!restore()) newPuzzle();
 })();

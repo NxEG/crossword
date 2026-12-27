@@ -1,31 +1,31 @@
 # BUILD — بصمة البناء (كل ملف لوحده)
 zip: crossword.zip
-zip_sha256: bd0feac8f896982637544a2b7a9c3f32d55f25d2adffbed3e1af0fed1ec9aff7
-zip_bytes: 70878
+zip_sha256: 5d50800e9b0ba6bdfc450b74995f2af5ee009f5b0550880c4bc1bf6910fefa4c
+zip_bytes: 74939
 fetch_calls_app_code: 0
 fetch_calls_service_worker: 1  (same-origin cache only)
-external_urls_in_code: 2
+external_urls_in_code: 3
 zip_deterministic: yes  (sorted entries, fixed 1980-01-01 timestamps, deflate 9)
 
 ## هاش كل ملف جوّه الزيب
 LICENSE                cd5a414549ee8ee945655239f7893af24fa24e8dce43dd10b1bbf9f7dbfb9a99
 NOTICE                 bd87094d03c644f3546dd91569248f5994ea0d54d91c6ac60487ef2ffea15463
-README.md              5abbbae87c62e793d2e68176b0172e002f02a53de135465717b06b8283cf648e
-app.js                 8caed31a741425ea23d036b2248439105378085b139120e25d424f5256025877
+README.md              6f76e096b587fb02a158875c9f920dc8c6f4ee9b42dd35b7968d293313bc4d7b
+app.js                 f62a2de2e714b8474bea9d6d095adef4692ed33545359aa6cafb312dfce91748
 check_clues.py         cc020a3ec6bb0e719cc1c64876bbc375e095ec382b33180646bee24c4320855b
 fonts/OFL.txt          ca2a87ccd77d27626af4e895fd59c8410c9361088d95db4b53ffa0911897d10d
 fonts/cairo-400.woff2  1b36945f5f6a3d1fed3783999b887d0c56cfd66a41a04212a28aa79abbdff0e1
 fonts/cairo-600.woff2  621909d2e4c8720d3af3a74028556956d343baaa5be48c47a0ad406607fc6515
 fonts/cairo-700.woff2  673212b4908a9a6366ad6beb8a8a58c91bc3cb7e6cc4802b315a240c2dd80eb9
 icon.svg               e0eff494b10b87b557343dfce72bd31bd5380d48c474d36459d4114d2a3d82b0
-index.html             39cd59e852313d6a058ecc8ebeba5aacff6e423b83ad86ee6aa177e690722775
+index.html             177e12d72a4dc11d060e3a926a7223d446457acc8814bd17bc3a3ce8b539de07
 licenses.html          dd4fb8ba247f0dfb23d25424bf7ba35873ccd9394f922f0f7755cb8ae19b3036
 manifest.webmanifest   92816d516e6c5d35e3b41006d5321f34e56c09b29333567007b911eb0323c931
 privacy.html           0b8c9d321aca344edef764bcb744f67355ac28740ee93543740f7f0bc5568841
 robots.txt             4225f2dadfd24e256ab78059b2d639f4890633dfdad3947c99c5dfcdd6d00ae6
 sitemap.xml            10f6e2daceae3aeb38002475e4bc223ae2f6351193c6d037f9f871b570577464
 styles.css             d5d764d144923cd1c0297b4ec65217b2090067f7186194a78445a5f390d0bb92
-sw.js                  d94a61744528ef4e107174080fe02e20b329d423a9ee38ecd0d01681c8d9c172
+sw.js                  60a6ec32d0b8c77f032bdb60fc23be670137985a1a4c07ca92ab967c221bd276
 vendor/LICENSE-layout-generator.txt 491777a2f4e8e30476a47716d307437da39fc8e4e2ef84ac12300f012d37b893
 vendor/layout_generator.js 6e6f79e6e1ec035f9fcfedd3f366559a5451a39bd1f639221ff7ce7b6017115e
-words.js               57778ea20a23a76ad85e1946517e0b7a6172ff49908afd7f22033c736c74fa0f
+words.js               7b08e227fa0150ccc10010c625baa5b68b9ca5d33c3669e3101dfe06c7bd4a29
