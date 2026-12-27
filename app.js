@@ -362,5 +362,15 @@
   $('revealBtn').addEventListener('click', reveal);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') $('status').textContent = ''; });
   window.addEventListener('resize', fitCells);
+
+  /* أوفلاين: تسجيل الـservice worker — من غيره «بدون إنترنت» كلام مش حقيقى */
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').then(function (r) {
+        console.log('[أوفلاين] الـservice worker اتسجل: ' + (r.scope || ''));
+      }).catch(function (e) { console.log('[أوفلاين] التسجيل فشل: ' + e.message); });
+    });
+  }
+
   newPuzzle();
 })();

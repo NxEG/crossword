@@ -1,7 +1,7 @@
 # BUILD — بصمة البناء (كل ملف لوحده)
 zip: crossword.zip
-zip_sha256: db62bc43d6fa608a6d0623ed11a7b557e2f6edc1929a0abfa3dcc4ba23cf5b23
-zip_bytes: 70280
+zip_sha256: 9d1968010dfeb82310cee740588416712d181b322b139d96980cf902e94fb1e8
+zip_bytes: 70464
 fetch_calls_app_code: 0
 fetch_calls_service_worker: 1  (same-origin cache only)
 external_urls_in_code: 2
@@ -11,7 +11,7 @@ zip_deterministic: yes  (sorted entries, fixed 1980-01-01 timestamps, deflate 9)
 LICENSE                cd5a414549ee8ee945655239f7893af24fa24e8dce43dd10b1bbf9f7dbfb9a99
 NOTICE                 bd87094d03c644f3546dd91569248f5994ea0d54d91c6ac60487ef2ffea15463
 README.md              0fbc214b34c1374ed8af519a0e11df4b9794d52e15ff5dfc162a95bf91ae1ab7
-app.js                 f4fc3292be2781aa76a96553e3431e702218bcbb52479de3ce6e304f087daf7c
+app.js                 8caed31a741425ea23d036b2248439105378085b139120e25d424f5256025877
 check_clues.py         cc020a3ec6bb0e719cc1c64876bbc375e095ec382b33180646bee24c4320855b
 fonts/OFL.txt          ca2a87ccd77d27626af4e895fd59c8410c9361088d95db4b53ffa0911897d10d
 fonts/cairo-400.woff2  1b36945f5f6a3d1fed3783999b887d0c56cfd66a41a04212a28aa79abbdff0e1
